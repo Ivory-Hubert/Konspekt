@@ -1,0 +1,2 @@
+# Konspekt
+C# konspekt
